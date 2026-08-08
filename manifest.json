@@ -1,18 +1,27 @@
 {
   "name": "Avantika General Store",
   "short_name": "Avantika",
-  "description": "Premium neighborhood general store in Ekta Nagar, Dhawas, Jaipur. Grocery, dairy, snacks, personal care, cleaning products, baby products, stationery and daily household essentials.",
+  "description": "General store in Ekta Nagar, Dhawas, Jaipur — grocery, dairy, snacks, personal care, cleaning products, baby products, stationery and daily household essentials.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#FAF8F5",
+  "background_color": "#FAFAF8",
   "theme_color": "#1B4332",
   "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "categories": ["shopping", "business"],
   "icons": [
     {
       "src": "images/logo.png",
       "sizes": "634x490",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "images/logo.png",
+      "sizes": "634x490",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

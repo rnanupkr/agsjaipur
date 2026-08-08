@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://agsjaipur.github.io/sitemap.xml
+# Block non-public config from indexing
+Disallow: /host.cfg
+
+Sitemap: https://www.agsjaipur.in/sitemap.xml
+Host: www.agsjaipur.in

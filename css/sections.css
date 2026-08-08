@@ -8,6 +8,7 @@
   right: 0;
   z-index: var(--z-nav);
   height: var(--nav-height);
+  padding-top: env(safe-area-inset-top, 0px);
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);

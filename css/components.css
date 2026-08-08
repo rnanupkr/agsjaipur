@@ -27,6 +27,8 @@
   position: relative;
   overflow: hidden;
   white-space: nowrap;
+  touch-action: manipulation;
+  min-height: 44px;
 }
 
 .btn--primary {

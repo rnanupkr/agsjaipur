@@ -13,6 +13,15 @@
 
   if (!nav) return;
 
+  function setMenuOpen(isOpen) {
+    toggle?.classList.toggle("active", isOpen);
+    overlay?.classList.toggle("open", isOpen);
+    toggle?.setAttribute("aria-expanded", String(isOpen));
+    toggle?.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+    overlay?.setAttribute("aria-hidden", String(!isOpen));
+    document.body.style.overflow = isOpen ? "hidden" : "";
+  }
+
   function handleNavScroll() {
     nav.classList.toggle("nav--scrolled", window.scrollY > 20);
   }
@@ -37,15 +46,11 @@
   }
 
   function toggleMobileNav() {
-    toggle?.classList.toggle("active");
-    overlay?.classList.toggle("open");
-    document.body.style.overflow = overlay?.classList.contains("open") ? "hidden" : "";
+    setMenuOpen(!overlay?.classList.contains("open"));
   }
 
   function closeMobileNav() {
-    toggle?.classList.remove("active");
-    overlay?.classList.remove("open");
-    document.body.style.overflow = "";
+    setMenuOpen(false);
   }
 
   function handleSmoothScroll(e) {
@@ -58,7 +63,7 @@
     e.preventDefault();
     closeMobileNav();
 
-    const top = target.getBoundingClientRect().top + window.scrollY - nav.offsetHeight;
+    const top = target.getBoundingClientRect().top + window.scrollY - nav.offsetHeight - 8;
     window.scrollTo({ top, behavior: "smooth" });
   }
 
@@ -68,6 +73,19 @@
   }, { passive: true });
 
   toggle?.addEventListener("click", toggleMobileNav);
+
+  overlay?.addEventListener("click", (e) => {
+    if (e.target === overlay) closeMobileNav();
+  });
+
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeMobileNav();
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 768) closeMobileNav();
+  });
+
   navLinks.forEach((link) => link.addEventListener("click", handleSmoothScroll));
 
   handleNavScroll();

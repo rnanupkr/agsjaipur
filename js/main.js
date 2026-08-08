@@ -28,7 +28,7 @@
     }
 
     /* Hide loader after minimum display time for premium feel */
-    const minLoadTime = 1200;
+    const minLoadTime = window.matchMedia("(max-width: 768px)").matches ? 700 : 1000;
     const startTime = performance.now();
 
     window.addEventListener("load", () => {
