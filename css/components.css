@@ -221,15 +221,16 @@
   pointer-events: none;
 }
 
-.loader__logo {
-  font-family: var(--font-display);
-  font-size: 2rem;
-  color: var(--color-accent);
-  letter-spacing: 0.05em;
+.loader__logo-img {
+  width: min(220px, 70vw);
+  height: auto;
+  object-fit: contain;
+  animation: loaderPulse 1.5s ease-in-out infinite;
 }
 
-.loader__logo span {
-  color: var(--color-secondary);
+@keyframes loaderPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(0.98); }
 }
 
 .loader__spinner {

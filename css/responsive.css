@@ -24,8 +24,13 @@
     --space-xl: 3rem;
   }
 
-  .nav__menu {
-    display: none;
+  .nav__logo {
+    height: 44px;
+  }
+
+  .hero__logo {
+    width: min(220px, 80vw);
+    margin-bottom: var(--space-md);
   }
 
   .nav__toggle {

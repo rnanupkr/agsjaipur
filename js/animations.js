@@ -31,7 +31,7 @@
 
   /* Hero text animation on load */
   const heroAnimated = document.querySelectorAll(
-    ".hero__title, .hero__tagline, .hero__desc, .hero__actions"
+    ".hero__logo, .hero__title, .hero__desc, .hero__actions"
   );
 
   heroAnimated.forEach((el) => {
