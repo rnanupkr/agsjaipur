@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://agsjaipur.github.io/sitemap.xml

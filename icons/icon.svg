@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#1B4332"/>
+  <path d="M256 96c-16 0-32 12-32 32v32h-64c-12 0-20 8-20 20v192c0 12 8 20 20 20h224c12 0 20-8 20-20V180c0-12-8-20-20-20h-64v-32c0-20-16-32-32-32h-28z" fill="#C9A227"/>
+  <circle cx="192" cy="256" r="24" fill="#FAF8F5"/>
+  <circle cx="256" cy="256" r="24" fill="#FAF8F5"/>
+  <circle cx="320" cy="256" r="24" fill="#FAF8F5"/>
+  <path d="M160 336h192" stroke="#FAF8F5" stroke-width="16" stroke-linecap="round"/>
+  <text x="256" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#FAF8F5">Avantika</text>
+</svg>

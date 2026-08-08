@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>Avantika General Store | Everything Your Home Needs — Jaipur</title>
+  <meta name="description" content="Avantika General Store in Ekta Nagar, Dhawas, Jaipur — your trusted neighborhood shop for grocery, dairy, snacks, personal care, cleaning products, baby products, stationery and daily household essentials. Owned by Manish & Rozy.">
+  <meta name="keywords" content="general store Jaipur, grocery store Dhawas, Avantika General Store, daily essentials Jaipur, neighborhood shop Ekta Nagar">
+  <meta name="author" content="Manish & Rozy">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://agsjaipur.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Avantika General Store | Everything Your Home Needs">
+  <meta property="og:description" content="Premium neighborhood general store in Ekta Nagar, Dhawas, Jaipur. General goods, daily essentials & friendly service.">
+  <meta property="og:url" content="https://agsjaipur.github.io/">
+  <meta property="og:site_name" content="Avantika General Store">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:image" content="https://agsjaipur.github.io/icons/icon.svg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Avantika General Store | Everything Your Home Needs">
+  <meta name="twitter:description" content="Your trusted neighborhood store in Jaipur for general goods, dairy, personal care & daily essentials.">
+
+  <!-- Favicon & PWA -->
+  <link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1B4332">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css">
+
+  <!-- Structured Data — LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Avantika General Store",
+    "description": "Premium neighborhood general store offering grocery, dairy, snacks, personal care, cleaning products, baby products, stationery and daily household essentials.",
+    "url": "https://agsjaipur.github.io/",
+    "telephone": "+917992464636",
+    "image": "https://agsjaipur.github.io/icons/icon.svg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ekta Nagar, Dhawas",
+      "addressLocality": "Jaipur",
+      "addressRegion": "Rajasthan",
+      "postalCode": "302012",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 26.9124,
+      "longitude": 75.7873
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "08:00",
+        "closes": "21:00"
+      }
+    ],
+    "priceRange": "₹",
+    "founder": [
+      { "@type": "Person", "name": "Manish" },
+      { "@type": "Person", "name": "Rozy" }
+    ],
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader__logo">Avantika <span>Store</span></div>
+    <div class="loader__spinner"></div>
+    <p class="loader__text">Loading excellence</p>
+  </div>
+
+  <!-- Navigation -->
+  <header id="nav" class="nav nav--transparent" role="banner">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__brand" aria-label="Avantika General Store — Home">
+        <span class="nav__brand-name">Avantika</span>
+        <span class="nav__brand-tag">General Store</span>
+      </a>
+
+      <nav class="nav__menu" aria-label="Main navigation">
+        <a href="#home" class="nav__link active">Home</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#categories" class="nav__link">Categories</a>
+        <a href="#why-us" class="nav__link">Why Choose Us</a>
+        <a href="#gallery" class="nav__link">Gallery</a>
+        <a href="#contact" class="nav__link">Contact</a>
+        <a href="#" class="nav__link nav__link--cta pos-link">POS Management Portal</a>
+      </nav>
+
+      <button id="navToggle" class="nav__toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Overlay -->
+    <nav id="navOverlay" class="nav__overlay" aria-label="Mobile navigation">
+      <a href="#home" class="nav__link">Home</a>
+      <a href="#about" class="nav__link">About</a>
+      <a href="#categories" class="nav__link">Categories</a>
+      <a href="#why-us" class="nav__link">Why Choose Us</a>
+      <a href="#gallery" class="nav__link">Gallery</a>
+      <a href="#contact" class="nav__link">Contact</a>
+      <a href="#" class="nav__link nav__link--cta pos-link">POS Management Portal</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-label="Welcome">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="hero__float-icons" aria-hidden="true">
+        <i class="fas fa-shopping-basket hero__float-icon"></i>
+        <i class="fas fa-store hero__float-icon"></i>
+        <i class="fas fa-box-open hero__float-icon"></i>
+        <i class="fas fa-house hero__float-icon"></i>
+      </div>
+
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span class="badge"><i class="fas fa-star"></i> Trusted Since Day One</span>
+        </div>
+        <h1 class="hero__title">
+          Avantika General Store
+          <span>Everything Your Home Needs</span>
+        </h1>
+        <p class="hero__tagline">"Everything Your Home Needs"</p>
+        <p class="hero__desc">
+          Your premium neighborhood destination for general goods and daily household essentials — served with warmth by Manish &amp; Rozy.
+        </p>
+        <div class="hero__actions">
+          <a href="tel:+917992464636" class="btn btn--secondary btn--lg">
+            <i class="fas fa-phone"></i> Call Now
+          </a>
+          <a href="https://maps.google.com/?q=Ekta+Nagar+Dhawas+Jaipur+302012" class="btn btn--outline btn--lg" target="_blank" rel="noopener noreferrer">
+            <i class="fas fa-map-marker-alt"></i> Get Directions
+          </a>
+          <a href="#" class="btn btn--outline btn--lg pos-link">
+            <i class="fas fa-cash-register"></i> POS Management Portal
+          </a>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll to about section">
+        <span class="hero__scroll-icon"></span>
+        Scroll
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">About Us</span>
+          <h2 id="about-title" class="section__title">Your Neighborhood Trusted Store</h2>
+          <div class="divider"></div>
+          <p class="section__subtitle">Quality products, affordable prices, and friendly service — everything a family needs under one roof.</p>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__image-wrapper reveal-left">
+            <img
+              class="about__image"
+              src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=800&q=80"
+              alt="Well-stocked general goods store interior"
+              width="800"
+              height="600"
+              loading="lazy"
+            >
+            <div class="about__image-accent">
+              <strong>100%</strong>
+              <span>Quality</span>
+            </div>
+          </div>
+
+          <div class="about__content reveal-right">
+            <h3>Welcome to Avantika General Store</h3>
+            <p class="lead">
+              Located in the heart of Ekta Nagar, Dhawas, Jaipur, Avantika General Store is your one-stop destination for all daily household needs. We take pride in offering a wide variety of products that cater to every member of your family.
+            </p>
+            <p>
+              From grocery and dairy to snacks, personal care, cleaning products, baby products, stationery, and daily household essentials — we stock everything you need for a comfortable home life. Our commitment to quality products at affordable prices has made us a beloved neighborhood store.
+            </p>
+            <p>
+              At Avantika, shopping isn't just a transaction — it's an experience built on trust, convenience, and genuine care for our community.
+            </p>
+
+            <ul class="about__features">
+              <li class="about__feature"><i class="fas fa-check-circle"></i> Grocery</li>
+              <li class="about__feature"><i class="fas fa-check-circle"></i> Dairy &amp; Bread</li>
+              <li class="about__feature"><i class="fas fa-check-circle"></i> Snacks &amp; Beverages</li>
+              <li class="about__feature"><i class="fas fa-check-circle"></i> Personal Care</li>
+              <li class="about__feature"><i class="fas fa-check-circle"></i> Cleaning Products</li>
+              <li class="about__feature"><i class="fas fa-check-circle"></i> Baby Products</li>
+              <li class="about__feature"><i class="fas fa-check-circle"></i> Stationery</li>
+              <li class="about__feature"><i class="fas fa-check-circle"></i> Daily Household Essentials</li>
+            </ul>
+
+            <div class="about__owners">
+              <p class="about__owners-label">Proudly Owned By</p>
+              <p class="about__owners-names">Manish &amp; Rozy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section id="categories" class="section section--alt" aria-labelledby="categories-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Our Products</span>
+          <h2 id="categories-title" class="section__title">Product Categories</h2>
+          <div class="divider"></div>
+          <p class="section__subtitle">Everything your home needs — from pantry staples to daily household essentials.</p>
+        </header>
+
+        <div class="categories__grid stagger-children">
+          <article class="category-card glass-card reveal">
+            <div class="category-card__icon"><i class="fas fa-shopping-basket"></i></div>
+            <h3 class="category-card__title">Grocery</h3>
+          </article>
+          <article class="category-card glass-card reveal">
+            <div class="category-card__icon"><i class="fas fa-cheese"></i></div>
+            <h3 class="category-card__title">Dairy &amp; Bread</h3>
+          </article>
+          <article class="category-card glass-card reveal">
+            <div class="category-card__icon"><i class="fas fa-cookie-bite"></i></div>
+            <h3 class="category-card__title">Snacks &amp; Beverages</h3>
+          </article>
+          <article class="category-card glass-card reveal">
+            <div class="category-card__icon"><i class="fas fa-pump-soap"></i></div>
+            <h3 class="category-card__title">Personal Care</h3>
+          </article>
+          <article class="category-card glass-card reveal">
+            <div class="category-card__icon"><i class="fas fa-spray-can-sparkles"></i></div>
+            <h3 class="category-card__title">Cleaning Products</h3>
+          </article>
+          <article class="category-card glass-card reveal">
+            <div class="category-card__icon"><i class="fas fa-baby"></i></div>
+            <h3 class="category-card__title">Baby Products</h3>
+          </article>
+          <article class="category-card glass-card reveal">
+            <div class="category-card__icon"><i class="fas fa-pencil-alt"></i></div>
+            <h3 class="category-card__title">Stationery</h3>
+          </article>
+          <article class="category-card glass-card reveal">
+            <div class="category-card__icon"><i class="fas fa-home"></i></div>
+            <h3 class="category-card__title">Daily Household Essentials</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="section" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Why Avantika</span>
+          <h2 id="why-title" class="section__title">Why Choose Us</h2>
+          <div class="divider"></div>
+          <p class="section__subtitle">Discover what makes Avantika General Store the preferred choice for families in our community.</p>
+        </header>
+
+        <div class="why__grid stagger-children">
+          <article class="why-card glass-card reveal">
+            <div class="why-card__check"><i class="fas fa-check"></i></div>
+            <h3 class="why-card__title">Premium Products</h3>
+            <p class="why-card__text">We source only trusted brands and quality products for your family.</p>
+          </article>
+          <article class="why-card glass-card reveal">
+            <div class="why-card__check"><i class="fas fa-check"></i></div>
+            <h3 class="why-card__title">Affordable Prices</h3>
+            <p class="why-card__text">Competitive pricing that respects your budget without compromising quality.</p>
+          </article>
+          <article class="why-card glass-card reveal">
+            <div class="why-card__check"><i class="fas fa-check"></i></div>
+            <h3 class="why-card__title">Trusted Local Store</h3>
+            <p class="why-card__text">A neighborhood institution built on years of trust and reliability.</p>
+          </article>
+          <article class="why-card glass-card reveal">
+            <div class="why-card__check"><i class="fas fa-check"></i></div>
+            <h3 class="why-card__title">Friendly Owners</h3>
+            <p class="why-card__text">Manish &amp; Rozy personally ensure every customer feels welcome.</p>
+          </article>
+          <article class="why-card glass-card reveal">
+            <div class="why-card__check"><i class="fas fa-check"></i></div>
+            <h3 class="why-card__title">Convenient Location</h3>
+            <p class="why-card__text">Easily accessible in Ekta Nagar, Dhawas — right in your neighborhood.</p>
+          </article>
+          <article class="why-card glass-card reveal">
+            <div class="why-card__check"><i class="fas fa-check"></i></div>
+            <h3 class="why-card__title">Well-Stocked Shelves</h3>
+            <p class="why-card__text">Grocery, dairy, snacks, and household essentials restocked regularly.</p>
+          </article>
+          <article class="why-card glass-card reveal">
+            <div class="why-card__check"><i class="fas fa-check"></i></div>
+            <h3 class="why-card__title">One Stop Shopping</h3>
+            <p class="why-card__text">Everything your home needs — all available under one roof.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Satisfaction / Stats -->
+    <section class="stats" aria-label="Customer satisfaction statistics">
+      <div class="container">
+        <div class="stats__grid">
+          <div class="stat-item reveal">
+            <p class="stat-item__number" data-counter="5000" data-suffix="+">0</p>
+            <p class="stat-item__label">Happy Customers</p>
+          </div>
+          <div class="stat-item reveal">
+            <p class="stat-item__number" data-counter="500" data-suffix="+">0</p>
+            <p class="stat-item__label">Products Available</p>
+          </div>
+          <div class="stat-item reveal">
+            <p class="stat-item__number" data-counter="98" data-suffix="%">0</p>
+            <p class="stat-item__label">Customer Satisfaction</p>
+          </div>
+          <div class="stat-item reveal">
+            <p class="stat-item__number" data-counter="7" data-suffix="">0</p>
+            <p class="stat-item__label">Days Open Weekly</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Highlights -->
+    <section class="section section--alt" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Highlights</span>
+          <h2 id="features-title" class="section__title">What Sets Us Apart</h2>
+          <div class="divider"></div>
+        </header>
+
+        <div class="features__grid">
+          <article class="feature-highlight reveal">
+            <div class="icon-circle feature-highlight__icon"><i class="fas fa-truck"></i></div>
+            <div>
+              <h3 class="feature-highlight__title">Quick &amp; Easy Shopping</h3>
+              <p class="feature-highlight__text">Well-organized aisles and friendly staff help you find what you need in minutes.</p>
+            </div>
+          </article>
+          <article class="feature-highlight reveal">
+            <div class="icon-circle icon-circle--gold feature-highlight__icon"><i class="fas fa-hand-holding-heart"></i></div>
+            <div>
+              <h3 class="feature-highlight__title">Community First</h3>
+              <p class="feature-highlight__text">We're not just a store — we're part of your neighborhood family.</p>
+            </div>
+          </article>
+          <article class="feature-highlight reveal">
+            <div class="icon-circle feature-highlight__icon"><i class="fas fa-tags"></i></div>
+            <div>
+              <h3 class="feature-highlight__title">Best Value Guarantee</h3>
+              <p class="feature-highlight__text">Quality products at prices that make sense for every household budget.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Gallery</span>
+          <h2 id="gallery-title" class="section__title">A Glimpse Inside</h2>
+          <div class="divider"></div>
+          <p class="section__subtitle">Take a look at our store — replace these images with your own photos anytime.</p>
+        </header>
+
+        <div class="gallery__grid">
+          <figure class="gallery__item reveal">
+            <img src="images/gallery-1.svg" alt="Grocery and general goods aisle" width="600" height="400" loading="lazy">
+            <figcaption class="gallery__overlay"><span class="gallery__caption">Grocery</span></figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="images/gallery-2.svg" alt="Well-organized grocery shelves" width="600" height="500" loading="lazy">
+            <figcaption class="gallery__overlay"><span class="gallery__caption">Organized Shelves</span></figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="images/gallery-3.svg" alt="Dairy and bread section" width="600" height="350" loading="lazy">
+            <figcaption class="gallery__overlay"><span class="gallery__caption">Dairy Section</span></figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="images/gallery-4.svg" alt="Personal care products aisle" width="600" height="450" loading="lazy">
+            <figcaption class="gallery__overlay"><span class="gallery__caption">Personal Care</span></figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="images/gallery-5.svg" alt="Snacks and beverages display" width="600" height="380" loading="lazy">
+            <figcaption class="gallery__overlay"><span class="gallery__caption">Snacks &amp; Beverages</span></figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="images/gallery-6.svg" alt="Store front welcome area" width="600" height="420" loading="lazy">
+            <figcaption class="gallery__overlay"><span class="gallery__caption">Welcome Area</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section--alt" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Testimonials</span>
+          <h2 id="testimonials-title" class="section__title">What Our Customers Say</h2>
+          <div class="divider"></div>
+        </header>
+
+        <div class="testimonials__grid stagger-children">
+          <blockquote class="testimonial-card glass-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-card__quote">"Avantika is our go-to store for everything. Quality products, fair prices, and Manish ji always greets us with a smile. Truly the best in the neighborhood!"</p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">P</div>
+              <div>
+                <cite class="testimonial-card__name">Priya Sharma</cite>
+                <p class="testimonial-card__location">Ekta Nagar Resident</p>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card glass-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-card__quote">"One stop for all our household needs. From baby products to cleaning supplies — they have it all. Rozy ma'am is so helpful in finding exactly what we need."</p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">R</div>
+              <div>
+                <cite class="testimonial-card__name">Rajesh Meena</cite>
+                <p class="testimonial-card__location">Dhawas Local</p>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card glass-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-card__quote">"Clean store, quality products, and very convenient location. We've been shopping here for years and wouldn't go anywhere else. Highly recommended!"</p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">A</div>
+              <div>
+                <cite class="testimonial-card__name">Anita Gupta</cite>
+                <p class="testimonial-card__location">Jaipur</p>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="section" aria-label="Call to action">
+      <div class="container">
+        <div class="cta-banner reveal-scale">
+          <div class="cta-banner__content">
+            <h2 class="cta-banner__title">Visit Us Today</h2>
+            <p class="cta-banner__text">Experience premium shopping at your neighborhood store. We're open daily and ready to serve you with a smile.</p>
+            <div class="cta-banner__actions">
+              <a href="tel:+917992464636" class="btn btn--secondary btn--lg pulse-glow">
+                <i class="fas fa-phone"></i> Call 7992464636
+              </a>
+              <a href="https://wa.me/917992464636?text=Hi%20Avantika%20General%20Store!" class="btn btn--outline btn--lg" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-whatsapp"></i> WhatsApp Us
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section--alt" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Get In Touch</span>
+          <h2 id="contact-title" class="section__title">Contact Us</h2>
+          <div class="divider"></div>
+          <p class="section__subtitle">We'd love to hear from you. Visit us, call us, or send a message anytime.</p>
+        </header>
+
+        <div class="contact__grid">
+          <div class="contact__info">
+            <article class="contact__card glass-card reveal-left">
+              <h3 class="contact__card-title"><i class="fas fa-store"></i> Avantika General Store</h3>
+              <address>
+                <p class="contact__detail"><i class="fas fa-map-marker-alt"></i> Ekta Nagar, Dhawas, Jaipur, Rajasthan – 302012</p>
+                <p class="contact__detail"><i class="fas fa-phone"></i> <a href="tel:+917992464636">7992464636</a></p>
+                <p class="contact__detail"><i class="fas fa-user-friends"></i> Owners: Manish &amp; Rozy</p>
+              </address>
+
+              <div class="contact__actions">
+                <a href="tel:+917992464636" class="btn btn--primary">
+                  <i class="fas fa-phone"></i> Call Now
+                </a>
+                <a href="https://maps.google.com/?q=Ekta+Nagar+Dhawas+Jaipur+302012" class="btn btn--outline-dark" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-map-marker-alt"></i> Google Maps
+                </a>
+                <a href="https://wa.me/917992464636?text=Hi%20Avantika%20General%20Store!" class="btn btn--outline-dark" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+              </div>
+
+              <div class="contact__hours">
+                <h4 class="contact__hours-title"><i class="fas fa-clock"></i> Business Hours</h4>
+                <ul class="contact__hours-list">
+                  <li><span>Monday – Saturday</span> <span>7:00 AM – 10:00 PM</span></li>
+                  <li><span>Sunday</span> <span>8:00 AM – 9:00 PM</span></li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="contact__card contact__qr glass-card reveal-left">
+              <div class="contact__qr-placeholder" aria-label="QR code placeholder for payment">
+                <i class="fas fa-qrcode"></i>
+              </div>
+              <p class="contact__qr-label">Scan to Pay — Replace with your UPI QR code</p>
+            </article>
+          </div>
+
+          <div class="contact__map reveal-right">
+            <iframe
+              title="Avantika General Store location on Google Maps"
+              src="https://maps.google.com/maps?q=Ekta+Nagar+Dhawas+Jaipur+Rajasthan+302012&output=embed"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <p class="footer__brand-name">Avantika <span>General Store</span></p>
+          <p class="footer__brand-text">Your premium neighborhood destination for everything your home needs. Quality products, affordable prices, and friendly service.</p>
+          <a href="#" class="btn btn--secondary btn--sm pos-link">
+            <i class="fas fa-cash-register"></i> POS Management Portal
+          </a>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Contact</h3>
+          <ul class="footer__links">
+            <li class="footer__contact-item"><i class="fas fa-map-marker-alt"></i> Ekta Nagar, Dhawas, Jaipur 302012</li>
+            <li class="footer__contact-item"><i class="fas fa-phone"></i> <a href="tel:+917992464636">7992464636</a></li>
+            <li class="footer__contact-item"><i class="fas fa-user-friends"></i> Manish &amp; Rozy</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Connect</h3>
+          <ul class="footer__links">
+            <li><a href="tel:+917992464636"><i class="fas fa-phone"></i> Call Us</a></li>
+            <li><a href="https://wa.me/917992464636" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+            <li><a href="https://maps.google.com/?q=Ekta+Nagar+Dhawas+Jaipur+302012" target="_blank" rel="noopener noreferrer"><i class="fas fa-map-marker-alt"></i> Directions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Avantika General Store. All rights reserved.</p>
+        <p>Designed with <span class="footer__heart" aria-label="love">❤️</span> for Manish &amp; Rozy</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Action Buttons -->
+  <a id="fabCall" href="tel:+917992464636" class="fab fab--call visible" aria-label="Call Avantika General Store">
+    <i class="fas fa-phone"></i>
+  </a>
+  <a id="fabWhatsapp" href="https://wa.me/917992464636?text=Hi%20Avantika%20General%20Store!" class="fab fab--whatsapp visible" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Avantika General Store">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <button id="scrollTopBtn" class="fab fab--scroll-top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/counters.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
