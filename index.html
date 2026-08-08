@@ -36,7 +36,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
@@ -94,7 +94,10 @@
 
   <!-- Loading Screen -->
   <div id="loader" class="loader" aria-hidden="true">
-    <img src="images/logo.png" alt="" class="loader__logo-img" width="634" height="490">
+    <div class="loader__brand-wrap">
+      <p class="loader__brand">Avantika</p>
+      <p class="loader__brand-sub">General Store</p>
+    </div>
     <div class="loader__spinner"></div>
     <p class="loader__text">Loading excellence</p>
   </div>
@@ -140,6 +143,14 @@
     <!-- Hero Section -->
     <section id="home" class="hero" aria-label="Welcome">
       <div class="hero__bg" aria-hidden="true">
+        <img
+          class="hero__bg-image"
+          src="https://images.unsplash.com/photo-1578916171727-4661c917be98?w=1920&q=80"
+          alt=""
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+        >
         <div class="hero__overlay"></div>
       </div>
 
@@ -147,28 +158,33 @@
         <i class="fas fa-shopping-basket hero__float-icon"></i>
         <i class="fas fa-store hero__float-icon"></i>
         <i class="fas fa-box-open hero__float-icon"></i>
-        <i class="fas fa-house hero__float-icon"></i>
+        <i class="fas fa-pump-soap hero__float-icon"></i>
       </div>
 
       <div class="hero__content">
-        <img src="images/logo.png" alt="Avantika General Store" class="hero__logo" width="634" height="490">
-        <div class="hero__badge">
-          <span class="badge"><i class="fas fa-star"></i> Trusted Since Day One</span>
-        </div>
-        <h1 class="hero__title">Everything Your Home Needs</h1>
-        <p class="hero__desc">
-          Your premium neighborhood destination for general goods and daily household essentials — served with warmth by Manish &amp; Rozy.
-        </p>
-        <div class="hero__actions">
-          <a href="tel:+917992464636" class="btn btn--secondary btn--lg">
-            <i class="fas fa-phone"></i> Call Now
-          </a>
-          <a href="https://maps.google.com/?q=Ekta+Nagar+Dhawas+Jaipur+302012" class="btn btn--outline btn--lg" target="_blank" rel="noopener noreferrer">
-            <i class="fas fa-map-marker-alt"></i> Get Directions
-          </a>
-          <a href="#" class="btn btn--outline btn--lg pos-link">
-            <i class="fas fa-cash-register"></i> POS Management Portal
-          </a>
+        <div class="hero__panel reveal-scale">
+          <p class="hero__hindi">विश्वास आपका, सेवा हमारी</p>
+          <p class="hero__eyebrow">Jaipur&apos;s Trusted General Store</p>
+          <h1 class="hero__brand">
+            <span class="hero__brand-name">Avantika</span>
+            <span class="hero__brand-line">General Store</span>
+          </h1>
+          <div class="hero__ornament" aria-hidden="true"><span></span><i class="fas fa-gem"></i><span></span></div>
+          <p class="hero__tagline">Everything Your Home Needs</p>
+          <p class="hero__desc">
+            Grocery, dairy, snacks, personal care, cleaning products, baby essentials, stationery &amp; daily household goods — curated with care by Manish &amp; Rozy.
+          </p>
+          <div class="hero__actions">
+            <a href="tel:+917992464636" class="btn btn--secondary btn--lg">
+              <i class="fas fa-phone"></i> Call Now
+            </a>
+            <a href="https://maps.google.com/?q=Ekta+Nagar+Dhawas+Jaipur+302012" class="btn btn--outline btn--lg" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-map-marker-alt"></i> Get Directions
+            </a>
+            <a href="#" class="btn btn--outline btn--lg pos-link">
+              <i class="fas fa-cash-register"></i> POS Management Portal
+            </a>
+          </div>
         </div>
       </div>
 
@@ -192,8 +208,8 @@
           <div class="about__image-wrapper reveal-left">
             <img
               class="about__image"
-              src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=800&q=80"
-              alt="Well-stocked general goods store interior"
+              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80"
+              alt="Packaged general goods and household products on store shelves"
               width="800"
               height="600"
               loading="lazy"
@@ -575,7 +591,9 @@
     <div class="container">
       <div class="footer__grid">
         <div class="footer__brand">
-          <img src="images/logo.png" alt="Avantika General Store" class="footer__logo" width="634" height="490">
+          <p class="footer__brand-name">Avantika</p>
+          <p class="footer__brand-sub">General Store</p>
+          <p class="footer__brand-hindi">विश्वास आपका, सेवा हमारी</p>
           <p class="footer__brand-text">Your premium neighborhood destination for everything your home needs. Quality products, affordable prices, and friendly service.</p>
           <a href="#" class="btn btn--secondary btn--sm pos-link">
             <i class="fas fa-cash-register"></i> POS Management Portal

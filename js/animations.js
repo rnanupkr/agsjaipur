@@ -29,14 +29,11 @@
     revealElements.forEach((el) => revealObserver.observe(el));
   }
 
-  /* Hero text animation on load */
-  const heroAnimated = document.querySelectorAll(
-    ".hero__logo, .hero__title, .hero__desc, .hero__actions"
-  );
-
-  heroAnimated.forEach((el) => {
-    el.classList.add("animate");
-  });
+  /* Hero text animation on load — panel uses Intersection Observer reveal-scale */
+  const heroPanel = document.querySelector(".hero__panel");
+  if (heroPanel) {
+    requestAnimationFrame(() => heroPanel.classList.add("visible"));
+  }
 
   /* Parallax effect on hero background */
   const heroBg = document.querySelector(".hero__bg-image");

@@ -17,6 +17,9 @@
 
 .section--alt {
   background: var(--color-bg-warm);
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(201, 162, 39, 0.06) 0%, transparent 45%),
+    radial-gradient(circle at 90% 80%, rgba(27, 67, 50, 0.05) 0%, transparent 40%);
 }
 
 .section__header {
@@ -26,18 +29,24 @@
   margin-bottom: var(--space-xl);
 }
 
+.section__title {
+  font-family: var(--font-elegant);
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+}
+
 .section__label {
   display: inline-block;
   font-size: 0.8125rem;
   font-weight: 600;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--color-secondary-dark);
   margin-bottom: var(--space-sm);
-}
-
-.section__title {
-  margin-bottom: var(--space-md);
+  padding: 0.35rem 1rem;
+  border: 1px solid rgba(201, 162, 39, 0.25);
+  border-radius: var(--radius-full);
+  background: rgba(201, 162, 39, 0.08);
 }
 
 .section__subtitle {

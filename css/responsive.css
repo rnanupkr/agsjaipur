@@ -25,12 +25,20 @@
   }
 
   .nav__logo {
-    height: 44px;
+    height: 42px;
   }
 
-  .hero__logo {
-    width: min(220px, 80vw);
-    margin-bottom: var(--space-md);
+  .hero__panel {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .hero__brand-name {
+    font-size: clamp(2.5rem, 12vw, 3.25rem);
+  }
+
+  .hero__brand-line {
+    letter-spacing: 0.2em;
+    padding: 0.45rem 1rem;
   }
 
   .nav__toggle {
