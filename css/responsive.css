@@ -1,203 +1,57 @@
-/* Responsive breakpoints */
-
-/* Large tablets & small laptops */
 @media (max-width: 1024px) {
-  .categories__grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .footer__grid {
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-lg);
-  }
-
-  .stats__grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+  .categories__grid { grid-template-columns: repeat(3, 1fr); }
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+  .stats__grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* Tablets */
 @media (max-width: 768px) {
   :root {
-    --nav-height: 70px;
+    --nav-height: 68px;
     --space-2xl: 4rem;
     --space-xl: 3rem;
   }
 
-  .nav__logo {
-    height: 42px;
+  .nav__menu { display: none; }
+  .nav__toggle { display: flex; }
+  .nav__overlay { display: flex; }
+  .nav__logo { height: 40px; }
+
+  .hero__overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(250, 250, 248, 0.97) 0%,
+      rgba(250, 250, 248, 0.92) 65%,
+      rgba(250, 250, 248, 0.85) 100%
+    );
   }
 
-  .hero__panel {
-    padding: 1.75rem 1.25rem;
-  }
+  .hero__bg-image { object-position: center; }
+  .hero__copy { max-width: 100%; text-align: center; margin-inline: auto; }
+  .hero__lead { margin-inline: auto; }
+  .hero__actions { justify-content: center; }
+  .hero__chips { justify-content: center; }
 
-  .hero__brand-name {
-    font-size: clamp(2.5rem, 12vw, 3.25rem);
-  }
+  .about__grid { grid-template-columns: 1fr; }
+  .about__features { grid-template-columns: 1fr; }
+  .categories__grid { grid-template-columns: repeat(2, 1fr); }
+  .why__grid { grid-template-columns: 1fr; }
+  .features__grid { grid-template-columns: 1fr; }
+  .testimonials__grid { grid-template-columns: 1fr; }
+  .contact__grid { grid-template-columns: 1fr; }
+  .gallery__grid { columns: 2; }
+  .footer__grid { grid-template-columns: 1fr; }
+  .footer__bottom { flex-direction: column; text-align: center; }
 
-  .hero__brand-line {
-    letter-spacing: 0.2em;
-    padding: 0.45rem 1rem;
-  }
-
-  .nav__toggle {
-    display: flex;
-  }
-
-  .nav__overlay {
-    display: flex;
-  }
-
-  .about__grid {
-    grid-template-columns: 1fr;
-    gap: var(--space-lg);
-  }
-
-  .about__image-accent {
-    width: 100px;
-    height: 100px;
-    bottom: -15px;
-    right: -10px;
-  }
-
-  .about__features {
-    grid-template-columns: 1fr;
-  }
-
-  .categories__grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .why__grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .features__grid {
-    grid-template-columns: 1fr;
-  }
-
-  .testimonials__grid {
-    grid-template-columns: 1fr;
-  }
-
-  .contact__grid {
-    grid-template-columns: 1fr;
-  }
-
-  .gallery__grid {
-    columns: 2;
-  }
-
-  .grid--2,
-  .grid--3,
-  .grid--4 {
-    grid-template-columns: 1fr;
-  }
-
-  .footer__grid {
-    grid-template-columns: 1fr;
-    gap: var(--space-lg);
-  }
-
-  .footer__bottom {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .hero__actions {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .hero__actions .btn {
-    width: 100%;
-    max-width: 280px;
-  }
-
-  .fab--call {
-    bottom: 90px;
-  }
-
-  .fab--whatsapp {
-    bottom: 154px;
-  }
+  .hero__actions .btn { width: 100%; max-width: 280px; }
 }
 
-/* Mobile */
 @media (max-width: 480px) {
-  :root {
-    --space-md: 1rem;
-    --space-lg: 1.75rem;
-    --space-xl: 2.5rem;
-    --space-2xl: 3.5rem;
-  }
-
-  .categories__grid {
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-sm);
-  }
-
-  .category-card {
-    padding: var(--space-md) var(--space-sm);
-  }
-
-  .category-card__icon {
-    width: 56px;
-    height: 56px;
-    font-size: 1.375rem;
-  }
-
-  .category-card__title {
-    font-size: 0.8125rem;
-  }
-
-  .why__grid {
-    grid-template-columns: 1fr;
-  }
-
-  .stats__grid {
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-sm);
-  }
-
-  .stat-item__number {
-    font-size: 2rem;
-  }
-
-  .gallery__grid {
-    columns: 1;
-  }
-
-  .cta-banner {
-    padding: var(--space-lg);
-  }
-
-  .contact__actions {
-    flex-direction: column;
-  }
-
-  .contact__actions .btn {
-    width: 100%;
-    justify-content: center;
-  }
-
-  .fab {
-    width: 50px;
-    height: 50px;
-    font-size: 1.25rem;
-    right: 16px;
-  }
-
-  .fab--call {
-    bottom: 82px;
-  }
-
-  .fab--whatsapp {
-    bottom: 142px;
-  }
-
-  .fab--scroll-top {
-    bottom: 22px;
-  }
+  .categories__grid { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  .category-card { padding: var(--space-md) 0.75rem; }
+  .stats__grid { grid-template-columns: 1fr 1fr; }
+  .gallery__grid { columns: 1; }
+  .fab { width: 48px; height: 48px; right: 16px; }
+  .fab--call { bottom: 84px; }
+  .fab--whatsapp { bottom: 140px; }
+  .fab--scroll-top { bottom: 24px; }
 }

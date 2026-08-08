@@ -29,10 +29,10 @@
     revealElements.forEach((el) => revealObserver.observe(el));
   }
 
-  /* Hero text animation on load — panel uses Intersection Observer reveal-scale */
-  const heroPanel = document.querySelector(".hero__panel");
-  if (heroPanel) {
-    requestAnimationFrame(() => heroPanel.classList.add("visible"));
+  /* Hero panel uses standard reveal observer */
+  const heroCopy = document.querySelector(".hero__copy");
+  if (heroCopy) {
+    requestAnimationFrame(() => heroCopy.classList.add("visible"));
   }
 
   /* Parallax effect on hero background */

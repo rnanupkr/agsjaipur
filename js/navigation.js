@@ -1,5 +1,5 @@
 /**
- * Navigation module — sticky header, mobile menu, smooth scroll, active links
+ * Navigation — sticky header, mobile menu, smooth scroll
  */
 
 (function () {
@@ -13,23 +13,12 @@
 
   if (!nav) return;
 
-  /** Toggle transparent vs solid nav based on scroll position */
   function handleNavScroll() {
-    const heroHeight = document.getElementById("home")?.offsetHeight || 600;
-    const scrollY = window.scrollY;
-
-    if (scrollY > heroHeight - nav.offsetHeight) {
-      nav.classList.remove("nav--transparent");
-      nav.classList.add("nav--solid");
-    } else {
-      nav.classList.add("nav--transparent");
-      nav.classList.remove("nav--solid");
-    }
+    nav.classList.toggle("nav--scrolled", window.scrollY > 20);
   }
 
-  /** Highlight active nav link based on visible section */
   function updateActiveLink() {
-    const scrollPos = window.scrollY + nav.offsetHeight + 100;
+    const scrollPos = window.scrollY + nav.offsetHeight + 80;
 
     sections.forEach((section) => {
       const top = section.offsetTop;
@@ -47,21 +36,18 @@
     });
   }
 
-  /** Open/close mobile navigation */
   function toggleMobileNav() {
     toggle?.classList.toggle("active");
     overlay?.classList.toggle("open");
     document.body.style.overflow = overlay?.classList.contains("open") ? "hidden" : "";
   }
 
-  /** Close mobile nav */
   function closeMobileNav() {
     toggle?.classList.remove("active");
     overlay?.classList.remove("open");
     document.body.style.overflow = "";
   }
 
-  /** Smooth scroll to anchor targets */
   function handleSmoothScroll(e) {
     const href = this.getAttribute("href");
     if (!href || !href.startsWith("#")) return;
@@ -72,25 +58,18 @@
     e.preventDefault();
     closeMobileNav();
 
-    const offset = nav.offsetHeight;
-    const top = target.getBoundingClientRect().top + window.scrollY - offset;
-
+    const top = target.getBoundingClientRect().top + window.scrollY - nav.offsetHeight;
     window.scrollTo({ top, behavior: "smooth" });
   }
 
-  /* Event listeners */
   window.addEventListener("scroll", () => {
     handleNavScroll();
     updateActiveLink();
   }, { passive: true });
 
   toggle?.addEventListener("click", toggleMobileNav);
+  navLinks.forEach((link) => link.addEventListener("click", handleSmoothScroll));
 
-  navLinks.forEach((link) => {
-    link.addEventListener("click", handleSmoothScroll);
-  });
-
-  /* Initial state */
   handleNavScroll();
   updateActiveLink();
 })();
