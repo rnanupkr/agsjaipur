@@ -264,21 +264,21 @@
     padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
   }
 
-  .fab {
+  .float-btn {
     width: 50px;
     height: 50px;
     right: max(16px, env(safe-area-inset-right, 16px));
   }
 
-  .fab--scroll-top {
+  .float-btn--top {
     bottom: calc(16px + env(safe-area-inset-bottom, 0px));
   }
 
-  .fab--call {
+  .float-btn--call {
     bottom: calc(76px + env(safe-area-inset-bottom, 0px));
   }
 
-  .fab--whatsapp {
+  .float-btn--whatsapp {
     bottom: calc(134px + env(safe-area-inset-bottom, 0px));
   }
 }

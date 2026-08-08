@@ -148,8 +148,8 @@
   margin-block: var(--space-md);
 }
 
-/* Floating action buttons */
-.fab {
+/* Floating action buttons — class name "float-btn" avoids conflict with Font Awesome ".fab" */
+.float-btn {
   position: fixed;
   z-index: var(--z-floating);
   width: 52px;
@@ -164,30 +164,45 @@
   transition: transform var(--duration-normal) var(--ease-out);
   opacity: 0;
   visibility: hidden;
+  text-decoration: none;
 }
 
-.fab.visible {
+.float-btn.visible {
   opacity: 1;
   visibility: visible;
 }
 
-.fab:hover {
+.float-btn:hover {
   transform: scale(1.08);
 }
 
-.fab--call {
+.float-btn__icon {
+  width: 26px;
+  height: 26px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.float-btn--call {
   bottom: 96px;
   right: 24px;
   background: var(--color-primary);
 }
 
-.fab--whatsapp {
+.float-btn--whatsapp {
   bottom: 158px;
   right: 24px;
   background: #25D366;
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.9);
 }
 
-.fab--scroll-top {
+.float-btn--whatsapp .float-btn__icon {
+  width: 28px;
+  height: 28px;
+}
+
+.float-btn--top {
   bottom: 34px;
   right: 24px;
   background: var(--color-secondary);
