@@ -1,12 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.agsjaipur.in/</loc>
-    <lastmod>2026-08-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en-in" href="https://www.agsjaipur.in/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agsjaipur.in/"/>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/about-avantika-general-store/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/grocery-store-in-dhawas-jaipur/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/general-store-in-dhawas-jaipur/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/kirana-store-in-dhawas-jaipur/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/daily-needs-store-dhawas/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/contact/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/location/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/faq/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/guides/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/guides/monthly-grocery-checklist/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/guides/how-to-store-rice-atta-dal/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/guides/how-to-read-expiry-dates/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.agsjaipur.in/privacy-policy/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>

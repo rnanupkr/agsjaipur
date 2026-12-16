@@ -1,50 +1,57 @@
 /* Animation utilities */
 
 /* Intersection Observer reveal animations */
-.reveal {
+.js .reveal {
   opacity: 0;
   transform: translateY(40px);
   transition: opacity var(--duration-slow) var(--ease-out),
               transform var(--duration-slow) var(--ease-out);
 }
 
-.reveal.visible {
+.js .reveal.visible {
   opacity: 1;
   transform: translateY(0);
 }
 
-.reveal-left {
+.js .reveal-left {
   opacity: 0;
   transform: translateX(-40px);
   transition: opacity var(--duration-slow) var(--ease-out),
               transform var(--duration-slow) var(--ease-out);
 }
 
-.reveal-left.visible {
+.js .reveal-left.visible {
   opacity: 1;
   transform: translateX(0);
 }
 
-.reveal-right {
+.js .reveal-right {
   opacity: 0;
   transform: translateX(40px);
   transition: opacity var(--duration-slow) var(--ease-out),
               transform var(--duration-slow) var(--ease-out);
 }
 
-.reveal-right.visible {
+.js .reveal-right.visible {
   opacity: 1;
   transform: translateX(0);
 }
 
-.reveal-scale {
+@media (max-width: 768px) {
+  .js .reveal-left:not(.visible),
+  .js .reveal-right:not(.visible) {
+    transform: translateY(40px);
+  }
+}
+
+.js .reveal-scale {
   opacity: 0;
   transform: scale(0.92) translateY(20px);
   transition: opacity var(--duration-slow) var(--ease-out),
               transform var(--duration-slow) var(--ease-out);
 }
 
-.reveal-scale.visible {
+.js .reveal-scale.visible {
   opacity: 1;
   transform: scale(1);
 }
@@ -106,10 +113,10 @@
     scroll-behavior: auto !important;
   }
 
-  .reveal,
-  .reveal-left,
-  .reveal-right,
-  .reveal-scale {
+  .js .reveal,
+  .js .reveal-left,
+  .js .reveal-right,
+  .js .reveal-scale {
     opacity: 1;
     transform: none;
   }

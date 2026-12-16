@@ -1,5 +1,5 @@
 /**
- * Navigation — sticky header, mobile menu, smooth scroll
+ * Navigation — sticky header, mobile menu, smooth scroll for in-page links
  */
 
 (function () {
@@ -8,8 +8,6 @@
   const nav = document.getElementById("nav");
   const toggle = document.getElementById("navToggle");
   const overlay = document.getElementById("navOverlay");
-  const navLinks = document.querySelectorAll(".nav__link, .nav__overlay .nav__link");
-  const sections = document.querySelectorAll("section[id]");
 
   if (!nav) return;
 
@@ -18,35 +16,11 @@
     overlay?.classList.toggle("open", isOpen);
     toggle?.setAttribute("aria-expanded", String(isOpen));
     toggle?.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
-    overlay?.setAttribute("aria-hidden", String(!isOpen));
     document.body.style.overflow = isOpen ? "hidden" : "";
   }
 
   function handleNavScroll() {
     nav.classList.toggle("nav--scrolled", window.scrollY > 20);
-  }
-
-  function updateActiveLink() {
-    const scrollPos = window.scrollY + nav.offsetHeight + 80;
-
-    sections.forEach((section) => {
-      const top = section.offsetTop;
-      const height = section.offsetHeight;
-      const id = section.getAttribute("id");
-
-      if (scrollPos >= top && scrollPos < top + height) {
-        navLinks.forEach((link) => {
-          link.classList.remove("active");
-          if (link.getAttribute("href") === `#${id}`) {
-            link.classList.add("active");
-          }
-        });
-      }
-    });
-  }
-
-  function toggleMobileNav() {
-    setMenuOpen(!overlay?.classList.contains("open"));
   }
 
   function closeMobileNav() {
@@ -55,9 +29,9 @@
 
   function handleSmoothScroll(e) {
     const href = this.getAttribute("href");
-    if (!href || !href.startsWith("#")) return;
+    if (!href || !href.startsWith("#") || href.length < 2) return;
 
-    const target = document.querySelector(href);
+    const target = document.getElementById(href.slice(1));
     if (!target) return;
 
     e.preventDefault();
@@ -65,29 +39,29 @@
 
     const top = target.getBoundingClientRect().top + window.scrollY - nav.offsetHeight - 8;
     window.scrollTo({ top, behavior: "smooth" });
+    history.replaceState(null, "", href);
   }
 
-  window.addEventListener("scroll", () => {
-    handleNavScroll();
-    updateActiveLink();
-  }, { passive: true });
+  window.addEventListener("scroll", handleNavScroll, { passive: true });
 
-  toggle?.addEventListener("click", toggleMobileNav);
+  toggle?.addEventListener("click", () => setMenuOpen(!overlay?.classList.contains("open")));
 
   overlay?.addEventListener("click", (e) => {
-    if (e.target === overlay) closeMobileNav();
+    if (e.target === overlay || e.target.closest("a")) closeMobileNav();
   });
 
   window.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeMobileNav();
+    if (e.key === "Escape" && overlay?.classList.contains("open")) {
+      closeMobileNav();
+      toggle?.focus();
+    }
   });
 
   window.addEventListener("resize", () => {
     if (window.innerWidth > 768) closeMobileNav();
   });
 
-  navLinks.forEach((link) => link.addEventListener("click", handleSmoothScroll));
+  document.querySelectorAll('a[href^="#"]').forEach((link) => link.addEventListener("click", handleSmoothScroll));
 
   handleNavScroll();
-  updateActiveLink();
 })();

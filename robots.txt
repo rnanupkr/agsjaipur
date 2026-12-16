@@ -1,8 +1,14 @@
+# robots.txt for https://www.agsjaipur.in
 User-agent: *
 Allow: /
 
-# Block non-public config from indexing
+# Source code, tests, internal docs and the POS host config are not public content
+Disallow: /src/
+Disallow: /tests/
+Disallow: /scripts/
+Disallow: /docs/
 Disallow: /host.cfg
+Disallow: /package.json
+Disallow: /package-lock.json
 
 Sitemap: https://www.agsjaipur.in/sitemap.xml
-Host: www.agsjaipur.in

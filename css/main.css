@@ -1,8 +1,9 @@
-/* Main stylesheet — imports all modules */
+/* Source stylesheet index — `npm run build` concatenates these, in this order, into css/site.min.css */
 @import url("variables.css");
 @import url("base.css");
 @import url("layout.css");
 @import url("components.css");
 @import url("sections.css");
+@import url("pages.css");
 @import url("animations.css");
 @import url("responsive.css");

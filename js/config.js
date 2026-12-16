@@ -51,7 +51,7 @@ function updatePosLinks(url) {
   links.forEach((link) => {
     link.href = url;
     link.setAttribute("target", "_blank");
-    link.setAttribute("rel", "noopener noreferrer");
+    link.setAttribute("rel", "nofollow noopener noreferrer");
   });
 }
 
@@ -63,7 +63,7 @@ async function loadHostConfig() {
   let portalUrl = POS_FALLBACK_URL;
 
   try {
-    const response = await fetch("host.cfg");
+    const response = await fetch("/host.cfg");
 
     if (!response.ok) {
       throw new Error(`Failed to load host.cfg: ${response.status}`);
