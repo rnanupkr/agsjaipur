@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirecting to Exam…</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    body { font-family: system-ui, sans-serif; display: flex; min-height: 100vh; margin: 0; align-items: center; justify-content: center; text-align: center; color: #222; background: #fafaf8; }
+    a { color: #0a58ca; }
+  </style>
+</head>
+<body>
+  <main>
+    <p id="msg">Redirecting to the exam portal…</p>
+    <noscript><p>JavaScript is required to open the exam portal. Please enable it and reload this page.</p></noscript>
+  </main>
+  <script>
+    /*
+     * agsjaipur.in/exam  ->  http://<HOST>:6003/exam
+     *
+     * HOST is read from /host.cfg (the same file used by the POS link), so when the
+     * EC2 IP changes, edit only the HOST= line in host.cfg and push.
+     */
+    (function () {
+      var PORT = 6003;
+      var PATH = "/exam";
+
+      function parse(text) {
+        var cfg = {};
+        text.split("\n").forEach(function (line) {
+          line = line.trim();
+          if (!line || line.charAt(0) === "#") return;
+          var i = line.indexOf("=");
+          if (i === -1) return;
+          var k = line.slice(0, i).trim();
+          var v = line.slice(i + 1).trim();
+          if (k && v) cfg[k] = v;
+        });
+        return cfg;
+      }
+
+      // no-store so an IP change in host.cfg takes effect immediately
+      fetch("/host.cfg", { cache: "no-store" })
+        .then(function (r) {
+          if (!r.ok) throw new Error("host.cfg " + r.status);
+          return r.text();
+        })
+        .then(function (text) {
+          var host = parse(text).HOST;
+          if (!host || !/^[A-Za-z0-9.\-]+$/.test(host)) throw new Error("Invalid HOST");
+          // keep any query string / hash the visitor arrived with
+          window.location.replace("http://" + host + ":" + PORT + PATH + window.location.search + window.location.hash);
+        })
+        .catch(function () {
+          document.getElementById("msg").textContent =
+            "Sorry, the exam portal could not be reached right now. Please try again in a few minutes.";
+        });
+    })();
+  </script>
+</body>
+</html>
